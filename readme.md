@@ -1,5 +1,7 @@
 # Dining Philosophers
 
+*Contributor:* Nathan Santiago
+
 This project solves the Dining Philosophers problem using a semaphore approach.
 
 A semaphore is a counter that controls access to a limited resource (i.e. forks).
